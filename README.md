@@ -1,0 +1,2 @@
+# Trading-stratergy
+Trading stratergy 
